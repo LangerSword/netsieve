@@ -1,0 +1,31 @@
+# ═══════════════════════════════════════════════════════════════
+#  NetSieve — IP Blacklist
+# ═══════════════════════════════════════════════════════════════
+#  One IPv4 address per line.  Lines starting with '#' are comments.
+#
+#  DEMO ENTRIES: These are for testing.  Add your own from OSINT
+#  feeds like AbuseIPDB, AlienVault OTX, or Emerging Threats.
+# ═══════════════════════════════════════════════════════════════
+
+# ── LOOPBACK (for safe local demo — any localhost traffic triggers) ──
+127.0.0.1
+
+# ── NMAP PUBLIC SCANNER (scanme.nmap.org — safe to probe) ──
+45.33.32.156
+
+# ── KNOWN TOR EXIT NODES (commonly flagged in threat intel) ──
+185.220.101.34
+185.220.101.35
+185.220.100.240
+
+# ── PUBLIC DNS (for easy demo — curl any website to trigger) ──
+8.8.8.8
+1.1.1.1
+
+# ── EXAMPLE MALICIOUS IPs (RFC 5737 documentation range) ──
+198.51.100.1
+198.51.100.23
+203.0.113.50
+203.0.113.99
+
+# ── ADD YOUR OWN BELOW ──
